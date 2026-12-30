@@ -5,9 +5,18 @@ permissions:
 jobs:
   build:
     runs-on: macos-15
-    timeout-minutes: 120
+    timeout-minutes: 360
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cargo/registry
+            ~/.cargo/git
+            photocraft/target
+          key: cargo-photocraft-0.25.0-x86_64-${{ hashFiles('construire.sh', 'patch.py') }}
+          restore-keys: |
+            cargo-photocraft-0.25.0-x86_64-
       - run: bash construire.sh
       - uses: actions/upload-artifact@v4
         with:
