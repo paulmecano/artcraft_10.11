@@ -1,0 +1,1 @@
+Version non officielle de PhotoCraft 0.25.0 pour macOS 10.13 (Mac Intel avec Metal). Sources d'origine : https://github.com/storytold/photocraft (licence MIT ou Apache 2.0). Non affilié aux auteurs. Les mises à jour automatiques sont désactivées.
