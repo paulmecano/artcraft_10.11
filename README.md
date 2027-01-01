@@ -1,7 +1,5 @@
-Logiciel visé par l'utilisateur : PhotoCraft (le launcher n'est pas l'objectif). Kit livré : photocraft-macos-10.13.zip (patch.py, construire.sh, workflow GitHub).
-
-Correctifs : cible 10.13 ; winit (thème, 10.14) ; rustls-platform-verifier (SecTrustEvaluate) ; mise à jour auto désactivée sur macOS.
-
-État : cargo check de photocraft + photocraft-cli (--features heif) réussi pour x86_64-apple-darwin. Pas d'édition de liens (pas de SDK Apple ici), pas de DMG produit, rien testé sur 10.13. Prochaine étape : lancer le workflow GitHub, puis tester sur le Mac ; rapporter les erreurs.
-
-Mise à jour du 01/01/2027 : l'utilisateur indique que ça marche. Publié sur https://github.com/paulmecano/artcraft_10.11/ (contenu non vérifié). GPU du Mac : Metal GPUFamily1 v3.
+PhotoCraft v0.25.0 for macOS 10.13 (December 30, 2026)
+Software targeted by the user: PhotoCraft (the launcher is not the goal). Kit delivered: photocraft-macos-10.13.zip (patch.py, construire.sh, GitHub workflow).
+Fixes: 10.13 deployment target; winit (theme, 10.14 API); rustls-platform-verifier (SecTrustEvaluate); automatic updates disabled on macOS.
+Status: `cargo check` of photocraft + photocraft-cli (--features heif) succeeded for x86_64-apple-darwin. No linking (no Apple SDK here), no DMG produced, nothing tested on 10.13. Next step: run the GitHub workflow, then test on the Mac; report any errors.
+Update, January 1, 2027: the user reports that it works. Published at https://github.com/paulmecano/artcraft_10.11/ (contents not verified). Mac GPU: Metal GPUFamily1 v3.
